@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Doody's Chic — Sheikh Zayed's Finest Fried Chicken</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="navbar">
+  <a href="index.html" class="nav-logo">
+    <div class="nav-logo-icon">DC</div>
+    <div class="nav-logo-text">Doody's <em>Chic</em></div>
+  </a>
+
+  <ul class="nav-links">
+    <li><a href="index.html" class="active">Home</a></li>
+    <li><a href="index.html#menu">Menu</a></li>
+    <li><a href="about.html">About Us</a></li>
+    <li><a href="reviews.html">Reviews</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+
+  <div class="nav-right">
+    <button class="nav-cart-btn">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/>
+        <line x1="3" y1="6" x2="21" y2="6"/>
+        <path d="M16 10a4 4 0 01-8 0"/>
+      </svg>
+      <span class="cart-badge" data-count="0">0</span>
+      Cart
+    </button>
+    <div class="nav-info">
+      <span class="nav-info-label">Mon – Fri</span>
+      <span class="nav-info-val">12:00 – 23:00</span>
+    </div>
+    <a href="tel:+201012345678" class="nav-phone">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:16px;height:16px;color:var(--red)">
+        <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.8 19.79 19.79 0 01.1 1.18 2 2 0 012 0h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14.92z"/>
+      </svg>
+      +20 101 234 5678
+    </a>
+    <button class="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="particles"></div>
+
+  <div class="hero-content">
+    <div class="hero-tag" id="heroTag">🔥 Now Serving</div>
+    <h1 id="heroTitle">Crispy<br><span class="red">Fried Chicken</span></h1>
+    <p class="hero-desc" id="heroDesc">
+      Golden, crunchy perfection — seasoned to the bone. Our signature recipe that keeps Sheikh Zayed coming back for more.
+    </p>
+    <div class="hero-actions">
+      <button class="btn btn-primary" onclick="openCart()">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:18px;height:18px">
+          <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/>
+        </svg>
+        Order Now
+      </button>
+      <a href="#menu" class="btn btn-outline">
+        See Menu
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:16px;height:16px"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+  </div>
+
+  <div class="hero-image-wrap">
+    <img id="heroImg" src="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=900&q=80" alt="Featured Item" onerror="this.style.opacity='0'" />
+    <div class="hero-badge new-tag" id="heroBadge1">NEW</div>
+  </div>
+
+  <!-- Decorative floaters -->
+  <span class="deco" style="top:15%;left:5%;animation-delay:0s">🌶️</span>
+  <span class="deco" style="bottom:20%;left:8%;animation-delay:2s">🍅</span>
+  <span class="deco" style="top:10%;right:5%;animation-delay:1s;font-size:60px">🧅</span>
+
+  <div class="hero-slide-nav">
+    <button class="slide-btn" id="slidePrev" aria-label="Previous">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+    </button>
+    <button class="slide-btn" id="slideNext" aria-label="Next">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+    </button>
+    <div class="slide-count" id="slideNum"><em>01</em> / 04</div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section id="menu">
+  <div class="section">
+    <div class="section-head">
+      <span class="section-tag">What We Serve</span>
+      <h2>Our Menu</h2>
+    </div>
+
+    <div class="menu-tabs">
+      <button class="tab-btn active" data-tab="all">All Items</button>
+      <button class="tab-btn" data-tab="chicken">Fried Chicken</button>
+      <button class="tab-btn" data-tab="sandwich">Sandwiches</button>
+      <button class="tab-btn" data-tab="wings">Wings</button>
+      <button class="tab-btn" data-tab="fries">Fries</button>
+      <button class="tab-btn" data-tab="drinks">Drinks</button>
+    </div>
+
+    <div class="menu-grid">
+
+      <!-- FRIED CHICKEN -->
+      <div class="menu-card" data-cat="chicken">
+        <div class="card-price">89 <small>EGP</small></div>
+        <div class="card-badge hot">HOT</div>
+        <img class="card-img" src="https://images.unsplash.com/photo-1569050467447-ce54b3bbc37d?auto=format&fit=crop&w=400&q=80" alt="Classic Crispy" onerror="this.src='https://images.unsplash.com/photo-1626645738196-c2a7c87a8f58?auto=format&fit=crop&w=400&q=80'" />
+        <div class="card-body">
+          <div class="card-name">Classic Crispy</div>
+          <div class="card-desc">Golden double-breaded chicken with our 11-spice crust. Served with your choice of dip.</div>
+          <div class="card-foot">
+            <div class="card-qty">
+              <button class="qty-btn qty-minus">−</button>
+              <span class="qty-num">1</span>
+              <button class="qty-btn qty-plus">+</button>
+            </div>
+            <button class="card-add">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card" data-cat="chicken">
+        <div class="card-price">95 <small>EGP</small></div>
+        <div class="card-badge new">NEW</div>
+        <img class="card-img" src="https://images.unsplash.com/photo-1626645738196-c2a7c87a8f58?auto=format&fit=crop&w=400&q=80" alt="Spicy Crispy" onerror="this.style.background='#2a2a2a'" />
+        <div class="card-body">
+          <div class="card-name">Spicy Crispy</div>
+          <div class="card-desc">Fiery marinated chicken with chili crust and a cayenne kick that lingers.</div>
+          <div class="card-foot">
+            <div class="card-qty">
+              <button class="qty-btn qty-minus">−</button>
+              <span class="qty-num">1</span>
+              <button class="qty-btn qty-plus">+</button>
+            </div>
+            <button class="card-add">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card" data-cat="chicken">
+        <div class="card-price">99 <small>EGP</small></div>
+        <img class="card-img" src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=400&q=80" alt="Honey Glazed" onerror="this.style.background='#2a2a2a'" />
+        <div class="card-body">
+          <div class="card-name">Honey Glazed</div>
+          <div class="card-desc">Sweet meets savory — crispy chicken drizzled with golden honey glaze and sesame seeds.</div>
+          <div class="card-foot">
+            <div class="card-qty">
+              <button class="qty-btn qty-minus">−</button>
+              <span class="qty-num">1</span>
+              <button class="qty-btn qty-plus">+</button>
+            </div>
+            <button class="card-add">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card" data-cat="chicken">
+        <div class="card-price">109 <small>EGP</small></div>
+        <img class="card-img" src="https://images.unsplash.com/photo-1632778149955-e80f8ceca2e8?auto=format&fit=crop&w=400&q=80" alt="Double Crispy" onerror="this.style.background='#2a2a2a'" />
+        <div class="card-body">
+          <div class="card-name">Double Crispy</div>
+          <div class="card-desc">Two pieces of our signature crispy chicken — perfect for the big appetite.</div>
+          <div class="card-foot">
+            <div class="card-qty">
+              <button class="qty-btn qty-minus">−</button>
+              <span class="qty-num">1</span>
+              <button class="qty-btn qty-plus">+</button>
+            </div>
+            <button class="card-add">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- SANDWICHES -->
+      <div class="menu-card" data-cat="sandwich">
+        <div class="card-price">79 <small>EGP</small></div>
+        <img class="card-img" src="https://images.unsplash.com/photo-1553979459-d2229ba7433b?auto=format&fit=crop&w=400&q=80" alt="Classic Chic Sandwich" onerror="this.style.background='#2a2a2a'" />
+        <div class="card-body">
+          <div class="card-name">Classic Chic Sandwich</div>
+          <div class="card-desc">Crispy fillet, fresh lettuce, pickles, and our signature Chic sauce on a toasted brioche bun.</div>
+          <div class="card-foot">
+            <div class="card-qty">
+              <button class="qty-btn qty-minus">−</button>
+              <span class="qty-num">1</span>
+              <button class="qty-btn qty-plus">+</button>
+            </div>
+            <button class="card-add">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card" data-cat="sandwich">
+        <div class="card-price">89 <small>EGP</small></div>
+        <div class="card-badge hot">HOT</div>
+        <img class="card-img" src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=400&q=80" alt="Spicy Chic Sandwich" onerror="this.style.background='#2a2a2a'" />
+        <div class="card-body">
+          <div class="card-name">Spicy Chic Sandwich</div>
+          <div class="card-desc">Extra-spicy marinated fillet, coleslaw, and jalapeño-ranch sauce for heat lovers.</div>
+          <div class="card-foot">
+            <div class="card-qty">
+              <button class="qty-btn qty-minus">−</button>
+              <span class="qty-num">1</span>
+              <button class="qty-btn qty-plus">+</button>
+            </div>
+            <button class="card-add">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card" data-cat="sandwich">
+        <div class="card-price">99 <small>EGP</small></div>
+        <img class="card-img" src="https://images.unsplash.com/photo-1550317138-10000687a72b?auto=format&fit=crop&w=400&q=80" alt="Loaded Club Sandwich" onerror="this.style.background='#2a2a2a'" />
+        <div class="card-body">
+          <div class="card-name">Loaded Club Sandwich</div>
+          <div class="card-desc">Double-layered with crispy chicken, cheese, turkey strips, caramelized onions, and aioli.</div>
+          <div class="card-foot">
+            <div class="card-qty">
+              <button class="qty-btn qty-minus">−</button>
+              <span class="qty-num">1</span>
+              <button class="qty-btn qty-plus">+</button>
+            </div>
+            <button class="card-add">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card" data-cat="sandwich">
+        <div class="card-price">109 <small>EGP</small></div>
+        <div class="card-badge new">NEW</div>
+        <img class="card-img" src="https://images.unsplash.com/photo-1565299507177-b0ac66763828?auto=format&fit=crop&w=400&q=80" alt="Signature Chic" onerror="this.style.background='#2a2a2a'" />
+        <div class="card-body">
+          <div class="card-name">Signature Chic</div>
+          <div class="card-desc">Our chef's special — double-breaded fillet, truffle mayo, rocket leaves, and smoked cheddar.</div>
+          <div class="card-foot">
+            <div class="card-qty">
+              <button class="qty-btn qty-minus">−</button>
+              <span class="qty-num">1</span>
+              <button class="qty-btn qty-plus">+</button>
+            </div>
+            <button class="card-add">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- WINGS -->
+      <div class="menu-card" data-cat="wings">
+        <div class="card-price">99 <small>EGP</small></div>
+        <div class="card-badge hot">HOT</div>
+        <img class="card-img" src="https://images.unsplash.com/photo-1527477396000-e27163b481c2?auto=format&fit=crop&w=400&q=80" alt="Buffalo Wings" onerror="this.style.background='#2a2a2a'" />
+        <div class="card-body">
+          <div class="card-name">Buffalo Wings (6pc)</div>
+          <div class="card-desc">Classic Buffalo sauce — tangy, hot, and perfectly crispy. Served with blue cheese dip.</div>
+          <div class="card-foot">
+            <div class="card-qty">
+              <button class="qty-btn qty-minus">−</button>
+              <span class="qty-num">1</span>
+              <button class="qty-btn qty-plus">+</button>
+            </div>
+            <button class="card-add">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card" data-cat="wings">
+        <div class="card-price">109 <small>EGP</small></div>
+        <img class="card-img" src="https://images.unsplash.com/photo-1567620832903-9fc6debc209f?auto=format&fit=crop&w=400&q=80" alt="Honey BBQ Wings" onerror="this.style.background='#2a2a2a'" />
+        <div class="card-body">
+          <div class="card-name">Honey BBQ Wings (6pc)</div>
+          <div class="card-desc">Sticky honey-barbecue glaze with a smoky finish. Sweet, rich, and impossible to stop eating.</div>
+          <div class="card-foot">
+            <div class="card-qty">
+              <button class="qty-btn qty-minus">−</button>
+              <span class="qty-num">1</span>
+              <button class="qty-btn qty-plus">+</button>
+            </div>
+            <button class="card-add">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card" data-cat="wings">
+        <div class="card-price">109 <small>EGP</small></div>
+        <div class="card-badge new">NEW</div>
+        <img class="card-img" src="https://images.unsplash.com/photo-1598103442097-8b74394b95c7?auto=format&fit=crop&w=400&q=80" alt="Garlic Parmesan Wings" onerror="this.style.background='#2a2a2a'" />
+        <div class="card-body">
+          <div class="card-name">Garlic Parmesan (6pc)</div>
+          <div class="card-desc">Buttery garlic sauce with shaved parmesan and fresh herbs. Rich and full of flavor.</div>
+          <div class="card-foot">
+            <div class="card-qty">
+              <button class="qty-btn qty-minus">−</button>
+              <span class="qty-num">1</span>
+              <button class="qty-btn qty-plus">+</button>
+            </div>
+            <button class="card-add">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card" data-cat="wings">
+        <div class="card-price">119 <small>EGP</small></div>
+        <div class="card-badge hot">🌶️ INFERNO</div>
+        <img class="card-img" src="https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=400&q=80" alt="Inferno Wings" onerror="this.style.background='#2a2a2a'" />
+        <div class="card-body">
+          <div class="card-name">Inferno Wings (6pc)</div>
+          <div class="card-desc">Our hottest wings — Carolina Reaper-level heat. Not for the faint-hearted. You've been warned.</div>
+          <div class="card-foot">
+            <div class="card-qty">
+              <button class="qty-btn qty-minus">−</button>
+              <span class="qty-num">1</span>
+              <button class="qty-btn qty-plus">+</button>
+            </div>
+            <button class="card-add">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- FRIES -->
+      <div class="menu-card" data-cat="fries">
+        <div class="card-price">39 <small>EGP</small></div>
+        <img class="card-img" src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=400&q=80" alt="Classic Fries" onerror="this.style.background='#2a2a2a'" />
+        <div class="card-body">
+          <div class="card-name">Classic Fries</div>
+          <div class="card-desc">Thick-cut golden fries, salted perfectly. Simple, satisfying, and always crispy.</div>
+          <div class="card-foot">
+            <div class="card-qty">
+              <button class="qty-btn qty-minus">−</button>
+              <span class="qty-num">1</span>
+              <button class="qty-btn qty-plus">+</button>
+            </div>
+            <button class="card-add">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card" data-cat="fries">
+        <div class="card-price">45 <small>EGP</small></div>
+        <img class="card-img" src="https://images.unsplash.com/photo-1541592106381-b31e9677c0e5?auto=format&fit=crop&w=400&q=80" alt="Seasoned Fries" onerror="this.style.background='#2a2a2a'" />
+        <div class="card-body">
+          <div class="card-name">Seasoned Fries</div>
+          <div class="card-desc">Tossed in our secret 7-spice blend. Smoky, garlicky, and addictively seasoned.</div>
+          <div class="card-foot">
+            <div class="card-qty">
+              <button class="qty-btn qty-minus">−</button>
+              <span class="qty-num">1</span>
+              <button class="qty-btn qty-plus">+</button>
+            </div>
+            <button class="card-add">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card" data-cat="fries">
+        <div class="card-price">59 <small>EGP</small></div>
+        <div class="card-badge new">BESTSELLER</div>
+        <img class="card-img" src="https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?auto=format&fit=crop&w=400&q=80" alt="Loaded Fries" onerror="this.style.background='#2a2a2a'" />
+        <div class="card-body">
+          <div class="card-name">Loaded Fries</div>
+          <div class="card-desc">Fries piled with melted cheddar, crispy chicken bits, jalapeños, sour cream, and chives.</div>
+          <div class="card-foot">
+            <div class="card-qty">
+              <button class="qty-btn qty-minus">−</button>
+              <span class="qty-num">1</span>
+              <button class="qty-btn qty-plus">+</button>
+            </div>
+            <button class="card-add">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card" data-cat="fries">
+        <div class="card-price">65 <small>EGP</small></div>
+        <div class="card-badge new">NEW</div>
+        <img class="card-img" src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=400&q=80" alt="Chic Special Fries" onerror="this.style.background='#2a2a2a'" />
+        <div class="card-body">
+          <div class="card-name">Chic Special Fries</div>
+          <div class="card-desc">Our house creation — seasoned fries topped with spicy sauce, pickled onions, and parmesan.</div>
+          <div class="card-foot">
+            <div class="card-qty">
+              <button class="qty-btn qty-minus">−</button>
+              <span class="qty-num">1</span>
+              <button class="qty-btn qty-plus">+</button>
+            </div>
+            <button class="card-add">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- DRINKS -->
+      <div class="menu-card" data-cat="drinks">
+        <div class="card-price">25 <small>EGP</small></div>
+        <img class="card-img" src="https://images.unsplash.com/photo-1622483767028-3f66f32aef97?auto=format&fit=crop&w=400&q=80" alt="Pepsi" onerror="this.style.background='#2a2a2a'" />
+        <div class="card-body">
+          <div class="card-name">Pepsi</div>
+          <div class="card-desc">Ice-cold Pepsi — the perfect companion for your crispy chicken meal. 330ml can.</div>
+          <div class="card-foot">
+            <div class="card-qty">
+              <button class="qty-btn qty-minus">−</button>
+              <span class="qty-num">1</span>
+              <button class="qty-btn qty-plus">+</button>
+            </div>
+            <button class="card-add">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card" data-cat="drinks">
+        <div class="card-price">25 <small>EGP</small></div>
+        <img class="card-img" src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=400&q=80" alt="Sprite" onerror="this.style.background='#2a2a2a'" />
+        <div class="card-body">
+          <div class="card-name">Sprite</div>
+          <div class="card-desc">Crisp, lemon-lime Sprite to cool down after those spicy wings. 330ml can.</div>
+          <div class="card-foot">
+            <div class="card-qty">
+              <button class="qty-btn qty-minus">−</button>
+              <span class="qty-num">1</span>
+              <button class="qty-btn qty-plus">+</button>
+            </div>
+            <button class="card-add">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card" data-cat="drinks">
+        <div class="card-price">25 <small>EGP</small></div>
+        <img class="card-img" src="https://images.unsplash.com/photo-1574482620811-1aa16ffe3c82?auto=format&fit=crop&w=400&q=80" alt="Coca Cola" onerror="this.style.background='#2a2a2a'" />
+        <div class="card-body">
+          <div class="card-name">Coca-Cola</div>
+          <div class="card-desc">The classic — ice-cold Coca-Cola. Pairs perfectly with everything on our menu. 330ml can.</div>
+          <div class="card-foot">
+            <div class="card-qty">
+              <button class="qty-btn qty-minus">−</button>
+              <span class="qty-num">1</span>
+              <button class="qty-btn qty-plus">+</button>
+            </div>
+            <button class="card-add">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card" data-cat="drinks">
+        <div class="card-price">25 <small>EGP</small></div>
+        <img class="card-img" src="https://images.unsplash.com/photo-1622483767028-3f66f32aef97?auto=format&fit=crop&w=400&q=80" alt="Pepsi Zero" onerror="this.style.background='#2a2a2a'" />
+        <div class="card-body">
+          <div class="card-name">Pepsi Zero</div>
+          <div class="card-desc">All the Pepsi taste with zero sugar. For those watching their intake without sacrificing flavor.</div>
+          <div class="card-foot">
+            <div class="card-qty">
+              <button class="qty-btn qty-minus">−</button>
+              <span class="qty-num">1</span>
+              <button class="qty-btn qty-plus">+</button>
+            </div>
+            <button class="card-add">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /menu-grid -->
+
+    <div class="load-more-wrap">
+      <a href="#menu" class="btn btn-outline">View Full Menu →</a>
+    </div>
+  </div>
+</section>
+
+<!-- PROMO: LOADED FRIES -->
+<div class="promo-section">
+  <div class="promo-text">
+    <span class="section-tag">Must Try</span>
+    <h2>Our Famous<br>Loaded Fries</h2>
+    <p>The most ordered item in Sheikh Zayed — thick golden fries piled high with melted cheese, crispy chicken bits, jalapeños, sour cream, and our signature chili drizzle. Pure indulgence in every bite.</p>
+    <div class="promo-features">
+      <div class="promo-feat">
+        <div class="promo-feat-ico">🧀</div>
+        <span>Melted Cheddar</span>
+      </div>
+      <div class="promo-feat">
+        <div class="promo-feat-ico">🌶️</div>
+        <span>Fresh Jalapeños</span>
+      </div>
+      <div class="promo-feat">
+        <div class="promo-feat-ico">🍗</div>
+        <span>Crispy Chicken Bits</span>
+      </div>
+    </div>
+    <button class="btn btn-primary" onclick="document.querySelector('[data-tab=fries]').click();document.getElementById('menu').scrollIntoView({behavior:'smooth'})">
+      Order Loaded Fries — 59 EGP
+    </button>
+  </div>
+  <div class="promo-img-wrap">
+    <img src="https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?auto=format&fit=crop&w=600&q=80" alt="Loaded Fries" onerror="this.style.opacity='0'" />
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div>
+        <a href="index.html" class="nav-logo" style="margin-bottom:0">
+          <div class="nav-logo-icon">DC</div>
+          <div class="nav-logo-text">Doody's <em>Chic</em></div>
+        </a>
+        <p>Sheikh Zayed's home of crispy fried chicken, loaded fries, and bold flavors. We fry with love, season with passion, and serve with pride.</p>
+        <div class="footer-social">
+          <a href="#" class="social-btn" title="Instagram">📸</a>
+          <a href="#" class="social-btn" title="Facebook">📘</a>
+          <a href="#" class="social-btn" title="TikTok">🎵</a>
+          <a href="#" class="social-btn" title="WhatsApp">💬</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#menu">Menu</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="reviews.html">Reviews</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Menu</h4>
+        <ul>
+          <li><a href="index.html#menu">Fried Chicken</a></li>
+          <li><a href="index.html#menu">Sandwiches</a></li>
+          <li><a href="index.html#menu">Wings</a></li>
+          <li><a href="index.html#menu">Fries</a></li>
+          <li><a href="index.html#menu">Drinks</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <div class="footer-contact-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          El-Narges District, Sheikh Zayed, 6th of October City, Giza, Egypt
+        </div>
+        <div class="footer-contact-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.8 19.79 19.79 0 01.1 1.18 2 2 0 012 0h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14.92z"/></svg>
+          +20 101 234 5678
+        </div>
+        <div class="footer-contact-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          Daily: 12:00 PM – 11:00 PM
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Doody's Chic. All rights reserved.</span>
+      <span>Made with 🔥 in Sheikh Zayed, Egypt</span>
+    </div>
+  </div>
+</footer>
+
+<!-- CART DRAWER -->
+<div class="cart-overlay" id="cartOverlay"></div>
+<div class="cart-drawer" id="cartDrawer">
+  <div class="cart-drawer-head">
+    <h3>Your Order</h3>
+    <button class="cart-close-btn" id="cartCloseBtn">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+  </div>
+  <div class="cart-items-list" id="cartItemsList"></div>
+  <div class="cart-drawer-foot">
+    <div class="cart-total-row">
+      <span>Total</span>
+      <strong id="cartTotal">0 EGP</strong>
+    </div>
+    <button class="btn btn-primary btn-full">
+      Checkout
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:16px;height:16px"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+    </button>
+  </div>
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast">
+  <span class="toast-icon">✅</span>
+  <span class="toast-msg"></span>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>

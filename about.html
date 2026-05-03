@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us — Doody's Chic</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="navbar">
+  <a href="index.html" class="nav-logo">
+    <div class="nav-logo-icon">DC</div>
+    <div class="nav-logo-text">Doody's <em>Chic</em></div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="index.html#menu">Menu</a></li>
+    <li><a href="about.html" class="active">About Us</a></li>
+    <li><a href="reviews.html">Reviews</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div class="nav-right">
+    <button class="nav-cart-btn">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/>
+      </svg>
+      <span class="cart-badge" data-count="0">0</span>
+      Cart
+    </button>
+    <div class="nav-info">
+      <span class="nav-info-label">Mon – Fri</span>
+      <span class="nav-info-val">12:00 – 23:00</span>
+    </div>
+    <a href="tel:+201012345678" class="nav-phone">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:16px;height:16px;color:var(--red)"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.8 19.79 19.79 0 01.1 1.18 2 2 0 012 0h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14.92z"/></svg>
+      +20 101 234 5678
+    </a>
+    <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="particles"></div>
+  <div class="breadcrumb">
+    <a href="index.html">Home</a>
+    <span>›</span>
+    <span style="color:var(--white)">About Us</span>
+  </div>
+  <h1>Our <span style="color:var(--red)">Story</span></h1>
+  <p>Born in Sheikh Zayed, built on bold flavors. We didn't just open a restaurant — we started a movement.</p>
+</section>
+
+<!-- OUR STORY -->
+<section class="section">
+  <div class="story-grid">
+    <div class="story-img-wrap">
+      <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=800&q=80" alt="Doody's Chic Restaurant" onerror="this.style.background='#1e1e1e'" />
+      <div class="story-float">
+        <div class="story-float-icon">🏆</div>
+        <div class="story-float-text">
+          <strong>2022</strong>
+          <span>Founded in Sheikh Zayed</span>
+        </div>
+      </div>
+    </div>
+    <div class="story-text">
+      <span class="section-tag">Who We Are</span>
+      <h2>Fried Chicken Done<br><span style="color:var(--red)">Right</span></h2>
+      <p>Doody's Chic was born from a simple obsession: make the crunchiest, most flavorful fried chicken in Egypt. What started as a weekend passion project in a Sheikh Zayed kitchen became the neighborhood's most-talked-about spot in just six months.</p>
+      <p>Our founder, Ahmed "Doody" Mansour, spent two years perfecting the batter — testing over 200 spice combinations before landing on the signature 11-spice blend that makes our chicken unlike anything else in Cairo.</p>
+      <p>Every piece is marinated for 24 hours, double-breaded by hand, and cooked to golden perfection. We don't believe in shortcuts. We believe in crunch.</p>
+      <div style="display:flex;gap:16px;flex-wrap:wrap;margin-top:32px">
+        <a href="index.html#menu" class="btn btn-primary">See Our Menu</a>
+        <a href="contact.html" class="btn btn-outline">Find Us</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats-bar">
+  <div class="stat-item">
+    <strong>50K+</strong>
+    <span>Orders Served</span>
+  </div>
+  <div class="stat-item">
+    <strong>4.9★</strong>
+    <span>Average Rating</span>
+  </div>
+  <div class="stat-item">
+    <strong>20+</strong>
+    <span>Menu Items</span>
+  </div>
+  <div class="stat-item">
+    <strong>3+</strong>
+    <span>Years of Crunch</span>
+  </div>
+</div>
+
+<!-- VALUES -->
+<section class="section">
+  <div class="section-head" style="text-align:center;max-width:600px;margin:0 auto 52px">
+    <span class="section-tag">What We Stand For</span>
+    <h2>Our Values</h2>
+  </div>
+  <div class="values-grid">
+    <div class="value-card">
+      <span class="value-icon">🔥</span>
+      <h3>Passion in Every Bite</h3>
+      <p>We obsess over every detail — the batter, the oil temperature, the timing. Mediocre chicken is not something we're capable of serving.</p>
+    </div>
+    <div class="value-card">
+      <span class="value-icon">🌿</span>
+      <h3>Fresh, Never Frozen</h3>
+      <p>All our chicken is sourced fresh daily from local Egyptian suppliers. No freezers. No shortcuts. Just quality ingredients, prepared fresh every morning.</p>
+    </div>
+    <div class="value-card">
+      <span class="value-icon">❤️</span>
+      <h3>Community First</h3>
+      <p>We're proud to be a Sheikh Zayed institution. We hire locally, source locally, and give back to the neighborhood that made us what we are.</p>
+    </div>
+    <div class="value-card">
+      <span class="value-icon">⚡</span>
+      <h3>Speed & Consistency</h3>
+      <p>Whether it's your first visit or your fiftieth, every order tastes exactly the same — because we've perfected our process and we never deviate.</p>
+    </div>
+    <div class="value-card">
+      <span class="value-icon">🏅</span>
+      <h3>Uncompromising Quality</h3>
+      <p>If an order doesn't meet our standards, we redo it. Every time, no questions asked. Your satisfaction isn't optional — it's our minimum standard.</p>
+    </div>
+    <div class="value-card">
+      <span class="value-icon">🌶️</span>
+      <h3>Bold Flavors Always</h3>
+      <p>Bland food is boring food. We pack every dish with character — from our 11-spice crispy to our inferno wings. Life's too short for mild chicken.</p>
+    </div>
+  </div>
+</section>
+
+<!-- THE PROCESS -->
+<div class="promo-section">
+  <div class="promo-text">
+    <span class="section-tag">How We Do It</span>
+    <h2>The Secret<br><span style="color:var(--red)">Process</span></h2>
+    <p>Great fried chicken doesn't happen by accident. Every single piece goes through our 5-step ritual — a process we've refined over three years and thousands of orders.</p>
+    <div class="promo-features" style="flex-direction:column;gap:18px;align-items:flex-start">
+      <div class="promo-feat" style="align-items:flex-start">
+        <div class="promo-feat-ico" style="background:rgba(232,60,46,0.2);font-size:20px;flex-shrink:0">01</div>
+        <div>
+          <strong style="display:block;margin-bottom:4px">24-Hour Marinade</strong>
+          <span style="color:var(--gray);font-size:13px">Fresh chicken soaks overnight in our secret buttermilk and spice brine.</span>
+        </div>
+      </div>
+      <div class="promo-feat" style="align-items:flex-start">
+        <div class="promo-feat-ico" style="background:rgba(232,60,46,0.2);font-size:20px;flex-shrink:0">02</div>
+        <div>
+          <strong style="display:block;margin-bottom:4px">Double Breading</strong>
+          <span style="color:var(--gray);font-size:13px">Hand-coated twice in our 11-spice seasoned flour for maximum crunch.</span>
+        </div>
+      </div>
+      <div class="promo-feat" style="align-items:flex-start">
+        <div class="promo-feat-ico" style="background:rgba(232,60,46,0.2);font-size:20px;flex-shrink:0">03</div>
+        <div>
+          <strong style="display:block;margin-bottom:4px">Perfect Temperature</strong>
+          <span style="color:var(--gray);font-size:13px">Fried in pure sunflower oil at precisely 175°C for the golden crunch.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="promo-img-wrap">
+    <img src="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=600&q=80" alt="Our Process" onerror="this.style.opacity='0'" />
+  </div>
+</div>
+
+<!-- TEAM -->
+<section class="section">
+  <div class="section-head" style="text-align:center;max-width:600px;margin:0 auto 52px">
+    <span class="section-tag">The People Behind the Crunch</span>
+    <h2>Meet the Team</h2>
+  </div>
+  <div class="team-grid">
+    <div class="team-card">
+      <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=400&q=80" alt="Ahmed Mansour" onerror="this.style.background='#1e1e1e'" />
+      <div class="team-card-body">
+        <h3>Ahmed "Doody" Mansour</h3>
+        <span>Founder & Head Chef</span>
+        <p style="font-size:13px;color:var(--gray);margin-top:8px;line-height:1.55">The mastermind behind the 11-spice blend. Doody has been perfecting fried chicken for 15 years.</p>
+      </div>
+    </div>
+    <div class="team-card">
+      <img src="https://images.unsplash.com/photo-1581299894007-aaa50297cf16?auto=format&fit=crop&w=400&q=80" alt="Nour Ibrahim" onerror="this.style.background='#1e1e1e'" />
+      <div class="team-card-body">
+        <h3>Nour Ibrahim</h3>
+        <span>Operations Manager</span>
+        <p style="font-size:13px;color:var(--gray);margin-top:8px;line-height:1.55">Nour ensures every order leaves the kitchen at peak quality and arrives at your table within minutes.</p>
+      </div>
+    </div>
+    <div class="team-card">
+      <img src="https://images.unsplash.com/photo-1606787366850-de6330128bfc?auto=format&fit=crop&w=400&q=80" alt="Karim Hassan" onerror="this.style.background='#1e1e1e'" />
+      <div class="team-card-body">
+        <h3>Karim Hassan</h3>
+        <span>Sauce Specialist</span>
+        <p style="font-size:13px;color:var(--gray);margin-top:8px;line-height:1.55">Every dip, glaze, and sauce you taste is Karim's creation — the man who makes the flavor sing.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div>
+        <a href="index.html" class="nav-logo"><div class="nav-logo-icon">DC</div><div class="nav-logo-text">Doody's <em>Chic</em></div></a>
+        <p>Sheikh Zayed's home of crispy fried chicken, loaded fries, and bold flavors. We fry with love, season with passion, and serve with pride.</p>
+        <div class="footer-social">
+          <a href="#" class="social-btn">📸</a>
+          <a href="#" class="social-btn">📘</a>
+          <a href="#" class="social-btn">🎵</a>
+          <a href="#" class="social-btn">💬</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#menu">Menu</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="reviews.html">Reviews</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Menu</h4>
+        <ul>
+          <li><a href="index.html#menu">Fried Chicken</a></li>
+          <li><a href="index.html#menu">Sandwiches</a></li>
+          <li><a href="index.html#menu">Wings</a></li>
+          <li><a href="index.html#menu">Fries</a></li>
+          <li><a href="index.html#menu">Drinks</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <div class="footer-contact-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          El-Narges District, Sheikh Zayed, 6th of October City, Giza, Egypt
+        </div>
+        <div class="footer-contact-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.8 19.79 19.79 0 01.1 1.18 2 2 0 012 0h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14.92z"/></svg>
+          +20 101 234 5678
+        </div>
+        <div class="footer-contact-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          Daily: 12:00 PM – 11:00 PM
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Doody's Chic. All rights reserved.</span>
+      <span>Made with 🔥 in Sheikh Zayed, Egypt</span>
+    </div>
+  </div>
+</footer>
+
+<!-- CART DRAWER -->
+<div class="cart-overlay" id="cartOverlay"></div>
+<div class="cart-drawer" id="cartDrawer">
+  <div class="cart-drawer-head">
+    <h3>Your Order</h3>
+    <button class="cart-close-btn" id="cartCloseBtn">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+  </div>
+  <div class="cart-items-list" id="cartItemsList"></div>
+  <div class="cart-drawer-foot">
+    <div class="cart-total-row">
+      <span>Total</span>
+      <strong id="cartTotal">0 EGP</strong>
+    </div>
+    <button class="btn btn-primary btn-full">Checkout →</button>
+  </div>
+</div>
+<div class="toast" id="toast"><span class="toast-icon">✅</span><span class="toast-msg"></span></div>
+
+<script src="main.js"></script>
+</body>
+</html>
